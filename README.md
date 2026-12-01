@@ -180,6 +180,10 @@ No resources.
 | <a name="output_subnets"></a> [subnets](#output\_subnets) | Map of created subnets keyed by index. |
 <!-- END_TF_DOCS -->
 
+## Maintainers
+
+Maintained by [CloudDrove](https://clouddrove.com/open-source): 200+ open-source Terraform modules for AWS, Azure, GCP, DigitalOcean, Cloudflare and Hetzner Cloud.
+
 ## License
 
 Mozilla Public License 2.0 - see [LICENSE](LICENSE)
